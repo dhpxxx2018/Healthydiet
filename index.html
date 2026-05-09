@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高血壓的健康飲食</title>
+  <style>
+    /* Art direction: 健康教育網站 → 清新、可信、現代、易讀
+       Palette: 低飽和綠與青綠為主，暖黃色作重點提示
+       Typography: 中文系統字體優先，提升繁體中文閱讀舒適度
+       Density: 寬鬆留白、卡片式資訊設計 */
+
+    :root, [data-theme="light"] {
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+      --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3.25rem);
+
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-5: 1.25rem;
+      --space-6: 1.5rem;
+      --space-8: 2rem;
+      --space-10: 2.5rem;
+      --space-12: 3rem;
+      --space-16: 4rem;
+      --space-20: 5rem;
+      --space-24: 6rem;
+
+      --color-bg: #f5f6f1;
+      --color-surface: #fcfcf8;
+      --color-surface-2: #f0f4ee;
+      --color-surface-offset: #e7efe8;
+      --color-surface-accent: #edf6f2;
+      --color-border: rgba(39, 55, 45, 0.12);
+      --color-divider: rgba(39, 55, 45, 0.08);
+      --color-text: #223129;
+      --color-text-muted: #5c6d63;
+      --color-text-faint: #86958c;
+      --color-primary: #2f7d67;
+      --color-primary-hover: #246553;
+      --color-primary-soft: #dceee6;
+      --color-secondary: #4f9081;
+      --color-highlight: #f1c96e;
+      --color-highlight-soft: #fff3d6;
+      --color-good: #3c7a4f;
+      --color-good-soft: #e6f3e8;
+      --color-warn: #9b5a2e;
+      --color-warn-soft: #f9eadf;
+      --color-shadow: 0 10px 30px rgba(34, 49, 41, 0.08);
+      --radius-sm: 0.5rem;
+      --radius-md: 0.875rem;
+      --radius-lg: 1.25rem;
+      --radius-xl: 1.75rem;
+      --radius-full: 9999px;
+      --content: 1160px;
+      --font-body: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      --transition: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      --header-height: 5rem;
+    }
+
+    [data-theme="dark"] {
+      --color-bg: #151a17;
+      --color-surface: #1b221e;
+      --color-surface-2: #212923;
+      --color-surface-offset: #28312b;
+      --color-surface-accent: #1d2c27;
+      --color-border: rgba(224, 235, 228, 0.12);
+      --color-divider: rgba(224, 235, 228, 0.08);
+      --color-text: #eef4f0;
+      --color-text-muted: #b6c4bc;
+      --color-text-faint: #8d9b93;
+      --color-primary: #82c2aa;
+      --color-primary-hover: #9cd1bc;
+      --color-primary-soft: #243a31;
+      --color-secondary: #9fcdbd;
+      --color-highlight: #f0c76b;
+      --color-highlight-soft: #463a1d;
+      --color-good: #95d1a4;
+      --color-good-soft: #24392b;
+      --color-warn: #edb186;
+      --color-warn-soft: #3d2b1e;
+      --color-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+    }
+
+    * , *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-height) + var(--space-4));
+      -webkit-text-size-adjust: none;
+      text-size-adjust: none;
+    }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background: var(--color-bg);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      line-height: 1.75;
+    }
+    img, svg { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; }
+    p { margin: 0; max-width: 72ch; }
+    ul { margin: 0; padding-left: 1.2em; }
+    h1, h2, h3, h4 { margin: 0; line-height: 1.2; }
+    ::selection { background: rgba(47, 125, 103, 0.22); }
+    :focus-visible {
+      outline: 3px solid var(--color-highlight);
+      outline-offset: 3px;
+      border-radius: var(--radius-sm);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: var(--space-4);
+      top: -3rem;
+      background: var(--color-primary);
+      color: #fff;
+      padding: var(--space-3) var(--space-4);
+      border-radius: var(--radius-full);
+      z-index: 1000;
+    }
+    .skip-link:focus { top: var(--space-4); }
+
+    .container {
+      width: min(calc(100% - 2rem), var(--content));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding-block: clamp(var(--space-12), 7vw, var(--space-24));
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 900px;
+    }
+
+    .section-heading {
+      display: grid;
+      gap: var(--space-3);
+      margin-bottom: var(--space-8);
+      max-width: 56rem;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      width: fit-content;
+      min-height: 44px;
+      padding: var(--space-2) var(--space-4);
+      border-radius: var(--radius-full);
+      background: var(--color-primary-soft);
+      color: var(--color-primary);
+      font-size: var(--text-sm);
+      font-weight: 700;
+    }
+    .section-heading h2 {
+      font-size: var(--text-xl);
+      letter-spacing: -0.02em;
+    }
+    .section-heading p {
+      color: var(--color-text-muted);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--color-bg) 84%, transparent);
+      border-bottom: 1px solid var(--color-divider);
+    }
+    .header-inner {
+      min-height: var(--header-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      min-height: 44px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      width: 2.75rem;
+      height: 2.75rem;
+      border-radius: 50%;
+      background: linear-gradient(145deg, var(--color-primary-soft), var(--color-surface));
+      color: var(--color-primary);
+      padding: 0.55rem;
+      box-shadow: inset 0 0 0 1px var(--color-border);
+    }
+    .brand-text small {
+      display: block;
+      color: var(--color-text-muted);
+      font-size: var(--text-xs);
+      font-weight: 600;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+    }
+
+    .menu-toggle,
+    .theme-toggle,
+    .back-to-top {
+      min-width: 44px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-full);
+      background: var(--color-surface);
+      cursor: pointer;
+      transition: transform var(--transition), background var(--transition), border-color var(--transition);
+      box-shadow: var(--color-shadow);
+    }
+    .menu-toggle:hover,
+    .theme-toggle:hover,
+    .back-to-top:hover,
+    .nav-link:hover,
+    .btn:hover,
+    .pill-link:hover {
+      transform: translateY(-1px);
+    }
+    .menu-toggle { display: none; }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      flex-wrap: wrap;
+    }
+    .nav-link {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 var(--space-4);
+      border-radius: var(--radius-full);
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      transition: background var(--transition), color var(--transition), transform var(--transition);
+    }
+    .nav-link.active {
+      background: var(--color-primary-soft);
+      color: var(--color-primary);
+    }
+
+    .hero {
+      position: relative;
+      overflow: clip;
+      padding-block: clamp(var(--space-16), 9vw, calc(var(--space-24) + var(--space-8)));
+    }
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto;
+      border-radius: 50%;
+      pointer-events: none;
+      filter: blur(10px);
+    }
+    .hero::before {
+      width: 18rem;
+      height: 18rem;
+      top: -5rem;
+      right: -4rem;
+      background: rgba(129, 194, 170, 0.14);
+    }
+    .hero::after {
+      width: 14rem;
+      height: 14rem;
+      bottom: -3rem;
+      left: -2rem;
+      background: rgba(241, 201, 110, 0.12);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: clamp(var(--space-8), 5vw, var(--space-16));
+      align-items: center;
+    }
+    .hero-copy {
+      display: grid;
+      gap: var(--space-5);
+      position: relative;
+      z-index: 1;
+    }
+    .hero h1 {
+      font-size: var(--text-2xl);
+      letter-spacing: -0.03em;
+      max-width: 12ch;
+    }
+    .hero-subtitle {
+      font-size: var(--text-lg);
+      color: var(--color-primary);
+      font-weight: 700;
+      max-width: 28ch;
+    }
+    .hero-intro {
+      color: var(--color-text-muted);
+      font-size: var(--text-base);
+      max-width: 62ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      padding-top: var(--space-2);
+    }
+    .btn,
+    .pill-link {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      padding: 0.9rem 1.2rem;
+      border-radius: var(--radius-full);
+      border: 1px solid transparent;
+      font-weight: 800;
+      transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+    }
+    .btn-primary {
+      background: var(--color-primary);
+      color: #fff;
+      box-shadow: var(--color-shadow);
+    }
+    .btn-primary:hover { background: var(--color-primary-hover); }
+    .btn-secondary {
+      background: var(--color-surface);
+      color: var(--color-text);
+      border-color: var(--color-border);
+    }
+
+    .hero-visual {
+      position: relative;
+      background: linear-gradient(180deg, var(--color-surface), var(--color-surface-accent));
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-xl);
+      padding: clamp(var(--space-5), 4vw, var(--space-8));
+      box-shadow: var(--color-shadow);
+      min-height: 26rem;
+      display: grid;
+      align-items: center;
+    }
+    .hero-visual svg { width: 100%; height: auto; }
+    .floating-note {
+      position: absolute;
+      right: var(--space-5);
+      bottom: var(--space-5);
+      max-width: 13rem;
+      padding: var(--space-4);
+      border-radius: var(--radius-lg);
+      background: color-mix(in srgb, var(--color-surface) 82%, transparent);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--color-shadow);
+    }
+    .floating-note strong { display: block; margin-bottom: var(--space-2); }
+    .floating-note p { color: var(--color-text-muted); font-size: var(--text-sm); }
+
+    .grid-3,
+    .grid-2,
+    .grid-auto {
+      display: grid;
+      gap: var(--space-5);
+    }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-auto { grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); }
+
+    .card,
+    .info-card,
+    .tip-card,
+    .scenario-card,
+    .meal-card,
+    .timeline-item {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--color-shadow);
+    }
+    .card,
+    .info-card,
+    .tip-card,
+    .scenario-card,
+    .meal-card {
+      padding: var(--space-6);
+    }
+
+    .info-card {
+      display: grid;
+      gap: var(--space-3);
+      background: linear-gradient(180deg, var(--color-surface), var(--color-surface-2));
+    }
+    .icon-chip {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      display: inline-grid;
+      place-items: center;
+      background: var(--color-primary-soft);
+      color: var(--color-primary);
+    }
+    .info-card h3,
+    .card h3,
+    .tip-card h3,
+    .scenario-card h3,
+    .meal-card h3,
+    .timeline-item h3 {
+      font-size: 1.15rem;
+    }
+    .muted { color: var(--color-text-muted); }
+
+    .pyramid {
+      display: grid;
+      gap: var(--space-3);
+      margin-top: var(--space-8);
+    }
+    .pyramid-row {
+      margin-inline: auto;
+      text-align: center;
+      border-radius: var(--radius-md);
+      padding: var(--space-3) var(--space-4);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--color-shadow);
+      font-weight: 700;
+    }
+    .pyramid-row:nth-child(1) { width: 34%; background: var(--color-highlight-soft); }
+    .pyramid-row:nth-child(2) { width: 48%; background: var(--color-warn-soft); }
+    .pyramid-row:nth-child(3) { width: 64%; background: var(--color-primary-soft); }
+    .pyramid-row:nth-child(4) { width: 80%; background: var(--color-surface-offset); }
+    .pyramid-row:nth-child(5) { width: 100%; background: var(--color-good-soft); }
+
+    .compare-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--color-shadow);
+      background: var(--color-surface);
+    }
+    table { width: 100%; min-width: 42rem; border-collapse: collapse; }
+    th, td {
+      padding: var(--space-4);
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--color-divider);
+    }
+    th {
+      background: var(--color-surface-2);
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+    }
+    tr:last-child td { border-bottom: 0; }
+    .good-col { background: color-mix(in srgb, var(--color-good-soft) 58%, var(--color-surface)); }
+    .warn-col { background: color-mix(in srgb, var(--color-warn-soft) 52%, var(--color-surface)); }
+
+    .checklist {
+      display: grid;
+      gap: var(--space-3);
+      list-style: none;
+      padding: 0;
+      margin-top: var(--space-6);
+    }
+    .checklist li {
+      display: flex;
+      gap: var(--space-3);
+      align-items: flex-start;
+      padding: var(--space-4);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--color-shadow);
+    }
+    .check {
+      width: 1.6rem;
+      height: 1.6rem;
+      flex: 0 0 1.6rem;
+      border-radius: 50%;
+      display: inline-grid;
+      place-items: center;
+      background: var(--color-primary-soft);
+      color: var(--color-primary);
+      font-weight: 900;
+      margin-top: 0.15rem;
+    }
+    .note-box {
+      margin-top: var(--space-5);
+      padding: var(--space-4) var(--space-5);
+      border-left: 4px solid var(--color-highlight);
+      border-radius: var(--radius-md);
+      background: var(--color-highlight-soft);
+      color: var(--color-text);
+    }
+
+    .timeline {
+      display: grid;
+      gap: var(--space-4);
+      position: relative;
+    }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: var(--space-4);
+      padding: var(--space-5);
+    }
+    .timeline-dot {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 50%;
+      background: var(--color-primary-soft);
+      color: var(--color-primary);
+      display: inline-grid;
+      place-items: center;
+      font-weight: 800;
+      margin-top: 0.2rem;
+    }
+
+    .scenario-card {
+      display: grid;
+      gap: var(--space-3);
+      background: linear-gradient(180deg, var(--color-surface), var(--color-surface-2));
+    }
+    .scenario-card ul,
+    .tip-card ul,
+    .meal-card ul,
+    .card ul { color: var(--color-text-muted); }
+
+    .tips-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+      gap: var(--space-4);
+      list-style: none;
+      padding: 0;
+    }
+    .tips-list li {
+      min-height: 100%;
+      padding: var(--space-5);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      background: var(--color-surface);
+      box-shadow: var(--color-shadow);
+      display: flex;
+      gap: var(--space-3);
+      align-items: flex-start;
+    }
+    .tips-list strong {
+      display: inline-grid;
+      place-items: center;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      background: var(--color-primary-soft);
+      color: var(--color-primary);
+      flex: 0 0 2rem;
+      font-size: var(--text-sm);
+    }
+
+    .do-dont table { min-width: 100%; }
+    .meal-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-4); }
+    .meal-card { background: linear-gradient(180deg, var(--color-surface), var(--color-surface-accent)); }
+    .meal-label {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      width: fit-content;
+      padding: 0 var(--space-4);
+      border-radius: var(--radius-full);
+      background: var(--color-primary-soft);
+      color: var(--color-primary);
+      font-size: var(--text-sm);
+      font-weight: 800;
+      margin-bottom: var(--space-3);
+    }
+
+    .site-footer {
+      padding: var(--space-10) 0 var(--space-12);
+      border-top: 1px solid var(--color-divider);
+      color: var(--color-text-muted);
+    }
+    .site-footer p + p {
+      margin-top: var(--space-2);
+      font-size: var(--text-sm);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 560ms ease, transform 560ms ease;
+      transition-delay: var(--delay, 0ms);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: var(--space-4);
+      bottom: var(--space-4);
+      z-index: 90;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .grid-3,
+      .grid-2,
+      .meal-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 { max-width: 16ch; }
+      .hero-visual { min-height: auto; }
+      .pyramid-row:nth-child(1) { width: 48%; }
+      .pyramid-row:nth-child(2) { width: 62%; }
+      .pyramid-row:nth-child(3) { width: 76%; }
+      .pyramid-row:nth-child(4) { width: 88%; }
+    }
+
+    @media (max-width: 860px) {
+      .menu-toggle { display: inline-flex; }
+      .site-nav {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        padding: var(--space-4);
+        background: color-mix(in srgb, var(--color-bg) 96%, transparent);
+        border-bottom: 1px solid var(--color-divider);
+        display: grid;
+        gap: var(--space-2);
+        transform-origin: top;
+        transform: scaleY(0.95);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .site-header.menu-open .site-nav {
+        transform: scaleY(1);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+      .nav-link { background: var(--color-surface); border: 1px solid var(--color-border); }
+      .header-inner { align-items: center; }
+    }
+
+    @media (max-width: 640px) {
+      .container { width: min(calc(100% - 1rem), var(--content)); }
+      .site-footer { padding-bottom: calc(var(--space-16) + var(--space-6)); }
+      .hero-actions,
+      .header-actions { flex-wrap: wrap; }
+      .btn, .pill-link { width: 100%; }
+      .floating-note {
+        position: static;
+        margin-top: var(--space-4);
+        max-width: none;
+      }
+      .timeline-item { grid-template-columns: 1fr; }
+      table { min-width: 36rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="返回頁首">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="健康飲食標誌">
+            <path d="M32 10C20.5 10 11 19.2 11 30.6C11 47.8 28.2 55 32 56.5C35.8 55 53 47.8 53 30.6C53 19.2 43.5 10 32 10Z" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/>
+            <path d="M24 31.5C26.8 26.2 31.8 23 38.5 22.2C38.2 28.5 35.4 34.2 30.8 39.2" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M21 42C24.5 40.2 28 38.8 31.5 37.8" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">高血壓飲食指南<small>健康、均衡、少鹽、可持續</small></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主要導覽">
+        <a class="nav-link" href="#overview">飲食關係</a>
+        <a class="nav-link" href="#balanced">均衡飲食</a>
+        <a class="nav-link" href="#foods">食物選擇</a>
+        <a class="nav-link" href="#dash">DASH 飲食</a>
+        <a class="nav-link" href="#reduce">減油鹽糖</a>
+        <a class="nav-link" href="#cooking">烹調方法</a>
+        <a class="nav-link" href="#dining-out">外出用餐</a>
+        <a class="nav-link" href="#tips">實踐貼士</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="切換深淺色模式" title="切換深淺色模式">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="開啟選單">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">日常飲食管理血壓</span>
+          <h1>高血壓的健康飲食</h1>
+          <p class="hero-subtitle">用日常飲食習慣幫助控制血壓，從少鹽、均衡、清淡開始。</p>
+          <p class="hero-intro">高血壓需要長期管理，而健康飲食是重要一環。減少鈉攝取、增加蔬果和全穀物、選擇低脂食物，再配合較清淡的烹調方法，有助建立更穩定、可持續的風險管理習慣。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#foods">查看飲食重點</a>
+            <a class="btn btn-secondary" href="#dining-out">外出點餐建議</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay: 100ms;">
+          <svg viewBox="0 0 560 440" xmlns="http://www.w3.org/2000/svg" aria-label="健康飲食插畫">
+            <defs>
+              <linearGradient id="plateGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="var(--color-surface)"/>
+                <stop offset="100%" stop-color="var(--color-surface-offset)"/>
+              </linearGradient>
+            </defs>
+            <rect x="24" y="30" width="512" height="372" rx="36" fill="var(--color-surface-2)" stroke="var(--color-border)"/>
+            <circle cx="245" cy="226" r="122" fill="url(#plateGrad)" stroke="var(--color-border)" stroke-width="6"/>
+            <circle cx="245" cy="226" r="93" fill="none" stroke="var(--color-primary-soft)" stroke-width="18"/>
+            <ellipse cx="212" cy="193" rx="28" ry="19" fill="#9fd5a6" opacity="0.92"/>
+            <ellipse cx="274" cy="182" rx="25" ry="17" fill="#b4dc78" opacity="0.95"/>
+            <ellipse cx="291" cy="240" rx="33" ry="22" fill="#f5c36d" opacity="0.95"/>
+            <ellipse cx="208" cy="257" rx="38" ry="21" fill="#f2a56d" opacity="0.9"/>
+            <rect x="229" y="216" width="36" height="56" rx="12" fill="#f3ead1"/>
+            <path d="M386 116c33 0 60 26 60 59 0 45-44 73-60 81-16-8-60-36-60-81 0-33 27-59 60-59Z" fill="var(--color-primary-soft)" stroke="var(--color-primary)" stroke-width="4"/>
+            <path d="M386 151c-13 0-25 10-25 24 0 20 19 31 25 34 6-3 25-14 25-34 0-14-12-24-25-24Z" fill="none" stroke="var(--color-primary)" stroke-width="4"/>
+            <path d="M344 290h133" stroke="var(--color-primary)" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+            <path d="M344 318c14 0 14-12 28-12s14 12 28 12 14-12 28-12 14 12 28 12 14-12 28-12" fill="none" stroke="var(--color-primary)" stroke-width="5" stroke-linecap="round"/>
+            <g opacity="0.78">
+              <path d="M103 103c17-25 37-38 61-45-2 29-17 56-47 75" fill="none" stroke="var(--color-secondary)" stroke-width="5" stroke-linecap="round"/>
+              <path d="M120 116c-2 15-8 29-16 40" fill="none" stroke="var(--color-secondary)" stroke-width="4" stroke-linecap="round"/>
+              <path d="M95 305c18-23 39-34 63-39-5 28-20 52-51 69" fill="none" stroke="var(--color-secondary)" stroke-width="5" stroke-linecap="round"/>
+            </g>
+            <path d="M460 178c16-10 36-12 50-8-5 16-16 29-31 39" fill="none" stroke="var(--color-highlight)" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+          <aside class="floating-note" aria-label="飲食重點提示">
+            <strong>重點不是短期戒口</strong>
+            <p>把少鹽、多菜、全穀、低脂食物變成平日習慣，比偶爾極端節食更實際。</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">認識飲食關係</span>
+          <h2>高血壓與飲食，關鍵在於長期模式</h2>
+          <p>高血壓常被稱為「隱形風險」，很多人日常未必有明顯不適，但血壓長期偏高會增加心血管問題風險。飲食中的鈉攝取過多，會令血壓控制更困難；相反，建立均衡、少加工、可持續的飲食模式，對長遠管理更重要。</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="info-card reveal">
+            <span class="icon-chip" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M7 7h8a3 3 0 1 1 0 6H9a3 3 0 1 0 0 6h8"/></svg>
+            </span>
+            <h3>少鹽</h3>
+            <p class="muted">鹽、豉油、湯粉、雞粉、濃味醬料和加工食品都可能令鈉攝取增加。少鹽不等於無味，而是學習用天然食材和香料提味。</p>
+          </article>
+          <article class="info-card reveal" style="--delay: 90ms;">
+            <span class="icon-chip" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 14c0-4 2-7 5-9 3 2 5 5 5 9a5 5 0 0 1-10 0Z"/><path d="M12 9c1 1 2 3 2 5"/></svg>
+            </span>
+            <h3>多蔬果</h3>
+            <p class="muted">蔬菜和水果可增加纖維及多種營養素，亦有助改善整體飲食結構。做法不必複雜，每餐多加一份菜已是好開始。</p>
+          </article>
+          <article class="info-card reveal" style="--delay: 180ms;">
+            <span class="icon-chip" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M7 7v10a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V7"/><path d="M10 11h4"/></svg>
+            </span>
+            <h3>少加工食品</h3>
+            <p class="muted">即食麵、午餐肉、香腸、醃菜、薯片和罐頭食品往往鈉、脂肪或糖分較高。並非完全不能吃，而是要減少頻率和份量。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="balanced">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">均衡飲食概念</span>
+          <h2>什麼是均衡飲食？重點是各類食物都要適量</h2>
+          <p>均衡飲食不是只吃某幾樣「健康食物」，而是讓全穀雜糧、蔬菜、水果、蛋白質來源及奶類或代替品互相配合。對高血壓人士而言，除了吃得夠，還要留意油、鹽、糖的總量和食物是否過度加工。</p>
+        </div>
+
+        <div class="grid-auto">
+          <article class="card reveal">
+            <h3>全穀雜糧類</h3>
+            <p class="muted">例如糙米、燕麥、全麥包、紅米、番薯。可逐步以部分全穀替代精製澱粉，令飽足感和纖維攝取更理想。</p>
+          </article>
+          <article class="card reveal" style="--delay: 60ms;">
+            <h3>蔬菜類</h3>
+            <p class="muted">深綠色、紅色、黃色蔬菜都值得輪流吃。可用灼菜、蒸菜、清炒少油等方式，避免過多醬汁掩蓋原味。</p>
+          </article>
+          <article class="card reveal" style="--delay: 120ms;">
+            <h3>水果類</h3>
+            <p class="muted">整個水果通常比果汁更合適，因為纖維較完整。可作早餐配搭或下午茶點心，減少依賴甜品。</p>
+          </article>
+          <article class="card reveal" style="--delay: 180ms;">
+            <h3>豆魚蛋肉類</h3>
+            <p class="muted">以豆腐、豆類、魚、去皮雞肉、瘦肉為主，幫助控制脂肪攝取。紅肉和加工肉宜少吃，不宜作為每天主要選擇。</p>
+          </article>
+          <article class="card reveal" style="--delay: 240ms;">
+            <h3>奶類及代替品</h3>
+            <p class="muted">較適合選低脂奶、低糖豆奶、無糖乳酪等。選購時可順便留意糖分及鈉含量，避免被「健康」字眼誤導。</p>
+          </article>
+          <article class="card reveal" style="--delay: 300ms;">
+            <h3>油、鹽、糖要少吃</h3>
+            <p class="muted">真正影響健康的，往往不是某一餐，而是長期累積。即使食物看來不鹹、不甜，醬料、加工和飲品都可能令攝取量增加。</p>
+          </article>
+        </div>
+
+        <div class="card reveal" style="margin-top: var(--space-8);">
+          <h3>簡化版健康飲食金字塔</h3>
+          <p class="muted">可把它理解為「底層吃得較多、頂層吃得較少」。不是一成不變的規條，而是日常選擇的方向盤。</p>
+          <div class="pyramid" aria-label="健康飲食金字塔">
+            <div class="pyramid-row">最少：高鹽、高糖、高油食物與濃味醬汁</div>
+            <div class="pyramid-row">適量：紅肉、甜品、油脂較高小食</div>
+            <div class="pyramid-row">適量而穩定：豆魚蛋肉類、奶類及代替品</div>
+            <div class="pyramid-row">多選：水果與各類蔬菜</div>
+            <div class="pyramid-row">基礎：全穀雜糧類，如糙米、燕麥、全麥包</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="foods">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">食物選擇方向</span>
+          <h2>哪些食物較適合高血壓人士？</h2>
+          <p>重點不在「神奇食物」，而在整體飲食模式。平日多選天然、較少加工、較低脂和較低鈉的食物，通常比單靠某一樣補充品或偏方更實際。</p>
+        </div>
+
+        <div class="compare-wrap reveal">
+          <table aria-label="高血壓人士食物選擇比較">
+            <thead>
+              <tr>
+                <th>分類</th>
+                <th class="good-col">建議多選</th>
+                <th class="warn-col">應少選</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>主食</strong></td>
+                <td class="good-col">燕麥、糙米、全麥包、紅米、燕麥飯；纖維較高，較有助建立穩定日常飲食。</td>
+                <td class="warn-col">即食麵、油炸麵、重味炒粉麵；往往鈉和油分較高。</td>
+              </tr>
+              <tr>
+                <td><strong>蔬果</strong></td>
+                <td class="good-col">各類蔬菜、水果；適合作為每餐基礎和茶點替代。</td>
+                <td class="warn-col">糖漬水果、加鹽蔬菜罐頭、濃糖果汁；纖維較少或額外加糖、加鹽。</td>
+              </tr>
+              <tr>
+                <td><strong>蛋白質</strong></td>
+                <td class="good-col">豆腐、豆類、魚、去皮雞肉、瘦肉；較適合常規食用。</td>
+                <td class="warn-col">加工肉、香腸、午餐肉、鹹魚；鈉高而且常較重口味。</td>
+              </tr>
+              <tr>
+                <td><strong>奶類與小食</strong></td>
+                <td class="good-col">低脂奶、無糖乳酪、原味堅果（適量）；可作較穩妥加餐。</td>
+                <td class="warn-col">薯片、油炸零食、高糖甜品；容易同時增加油、鹽、糖。</td>
+              </tr>
+              <tr>
+                <td><strong>調味與飲品</strong></td>
+                <td class="good-col">清水、清茶、無糖飲品、天然香草香料；較有助減少額外負擔。</td>
+                <td class="warn-col">含糖飲品、濃味醬汁、甜飲、重鹹湯底；容易在不知不覺下攝取過量。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card reveal do-dont" style="margin-top: var(--space-8);">
+          <h3>高血壓飲食 Do / Don't</h3>
+          <div class="compare-wrap" style="margin-top: var(--space-4); box-shadow: none;">
+            <table aria-label="高血壓飲食 Do 和 Don't">
+              <thead>
+                <tr>
+                  <th>Do</th>
+                  <th>Don't</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>每餐先安排菜，再決定主食和肉類份量。</td>
+                  <td>把醬汁、湯底和加工配料當作理所當然。</td>
+                </tr>
+                <tr>
+                  <td>多用原味食材，慢慢訓練口味轉清淡。</td>
+                  <td>以為「不吃鹽」就夠，而忽略隱藏鈉來源。</td>
+                </tr>
+                <tr>
+                  <td>外出點餐主動要求少汁、少鹽、少油。</td>
+                  <td>經常以炸物、加工肉和甜飲作方便之選。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="dash">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">DASH 飲食重點</span>
+          <h2>把 DASH 概念當作日常參考，不必追求完美</h2>
+          <p>DASH 是一種幫助控制高血壓的飲食模式，重點是多吃蔬菜、水果、全穀、豆類、堅果、低脂奶類、魚和家禽，同時減少鈉、甜食、含糖飲品、紅肉和高飽和脂肪食物。</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card reveal">
+            <h3>DASH 可以怎樣理解？</h3>
+            <p class="muted">你可以把它看成一個「整體飲食框架」：多天然食材、少加工、少鹽、少高脂高糖，而不是短時間內完全改變所有飲食習慣。對一般家庭來說，先從每天一餐開始調整，往往更容易維持。</p>
+            <ul class="checklist">
+              <li><span class="check">✓</span><span>多放蔬菜和水果，令餐盤顏色更自然豐富。</span></li>
+              <li><span class="check">✓</span><span>主食逐步改用部分全穀，如糙米、燕麥、全麥包。</span></li>
+              <li><span class="check">✓</span><span>蛋白質來源以豆類、魚、去皮雞、豆腐為主。</span></li>
+              <li><span class="check">✓</span><span>奶類可選低脂、低糖版本，注意份量和標籤。</span></li>
+            </ul>
+          </article>
+          <article class="card reveal" style="--delay: 100ms;">
+            <h3>Checklist：今日是否接近 DASH？</h3>
+            <ul class="checklist">
+              <li><span class="check">✓</span><span>今日有沒有至少兩餐加菜？</span></li>
+              <li><span class="check">✓</span><span>有沒有用水果代替一款甜點或甜飲？</span></li>
+              <li><span class="check">✓</span><span>有沒有減少加工肉、罐頭或即食麵？</span></li>
+              <li><span class="check">✓</span><span>有沒有避免過鹹湯底或重味醬汁？</span></li>
+              <li><span class="check">✓</span><span>今日主食是否至少有一部分來自全穀？</span></li>
+              <li><span class="check">✓</span><span>飲品是否以水、清茶或無糖飲品為主？</span></li>
+            </ul>
+            <div class="note-box">較低鈉攝取（例如約 1500mg）對部分人士可能更有幫助，但實際需要應按個人情況、病史及醫護人員或營養師建議調整。</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reduce">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">減油、鹽、糖</span>
+          <h2>不是一刀切，而是從最常見的習慣開始改</h2>
+          <p>不少人以為自己吃得不算重口味，但實際上醬料、飲品、外賣和加工食品已累積不少油、鹽、糖。與其追求完全清淡，不如先從最容易做到的地方入手。</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="tip-card reveal">
+            <h3>減鹽</h3>
+            <ul>
+              <li>少用豉油、蠔油、雞粉、湯粉、濃縮湯底。</li>
+              <li>多用薑、蔥、蒜、胡椒、檸檬、香草提味。</li>
+              <li>購買加工食品、醬料或預先包裝食物時，留意鈉含量。</li>
+              <li>習慣重口味的人可逐步減鹽，味覺通常會慢慢適應。</li>
+            </ul>
+          </article>
+          <article class="tip-card reveal" style="--delay: 90ms;">
+            <h3>減油</h3>
+            <ul>
+              <li>少煎炸，改用蒸、焗、灼、燉、煮等方式。</li>
+              <li>選瘦肉、去皮雞，減少肥肉和炸皮。</li>
+              <li>快炒時可先量油，再下鑊，避免邊煮邊加。</li>
+              <li>濃湯、忌廉汁和油潤醬汁亦可能帶來不少脂肪。</li>
+            </ul>
+          </article>
+          <article class="tip-card reveal" style="--delay: 180ms;">
+            <h3>減糖</h3>
+            <ul>
+              <li>少喝汽水、珍珠奶茶、甜咖啡、甜檸茶和其他甜飲。</li>
+              <li>甜品份量可減少，改為分享或隔天才吃。</li>
+              <li>以水果代替部分甜食，先從最常喝的一杯甜飲開始減。</li>
+              <li>選「低脂」產品時，也要留意是否同時加了不少糖。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cooking">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">健康烹調方法</span>
+          <h2>簡單煮法，往往最能保留原味和控制調味</h2>
+          <p>較健康的烹調方式通常更容易控制油和鹽，也較少需要重口味芡汁。重點不是令每餐都很清寡，而是用合適方法保留食材本身味道。</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot">1</div>
+            <div>
+              <h3>蒸、灼、煮</h3>
+              <p class="muted">適合魚、菜、豆腐、雞肉和湯麵等，所需油分通常較少，亦較容易避免重鹹醬汁。</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal" style="--delay: 80ms;">
+            <div class="timeline-dot">2</div>
+            <div>
+              <h3>燉、焗</h3>
+              <p class="muted">可令食材味道更集中，配合洋蔥、番茄、香草等天然材料，也能減少依賴高鈉調味。</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal" style="--delay: 160ms;">
+            <div class="timeline-dot">3</div>
+            <div>
+              <h3>少油快炒</h3>
+              <p class="muted">快炒不是不能吃，關鍵是油量和醬料份量。先下菜、後落少量調味，通常比濃味炒法更合適。</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal" style="--delay: 240ms;">
+            <div class="timeline-dot">!</div>
+            <div>
+              <h3>應盡量少用的方法</h3>
+              <p class="muted">油炸、半煎炸、大量濃味醬汁、重鹽重糖芡汁，容易令油、鹽、糖同時升高，亦令原本普通食材變成高負擔選擇。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="dining-out">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">外出用餐實用指南</span>
+          <h2>在香港外食，也可以吃得較清淡</h2>
+          <p>外出用餐未必要完全放棄健康飲食，重點是懂得點餐和提出要求。要求少飯、多菜、少汁、少鹽、少油，通常已可大幅改善整體選擇。</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="scenario-card reveal">
+            <h3>茶餐廳</h3>
+            <ul>
+              <li>可優先選清湯粉麵、白切雞去皮、蒸魚、豆腐、烚菜。</li>
+              <li>點飯時可要求少飯、多菜、少汁，避免汁撈飯。</li>
+              <li>少選焗豬扒飯、炸雞髀、濃味炒粉麵、加工肉早餐。</li>
+              <li>飲品以水、清茶或走甜飲品較穩妥。</li>
+            </ul>
+          </article>
+          <article class="scenario-card reveal" style="--delay: 90ms;">
+            <h3>快餐店</h3>
+            <ul>
+              <li>選烤雞、魚柳（非炸）、粟米、沙律、熱菜等較簡單配搭。</li>
+              <li>醬汁可分開上，避免全部拌勻後難以控制份量。</li>
+              <li>早餐少選香腸、火腿、午餐肉，改配蛋、燕麥或低糖飲品。</li>
+              <li>套餐可先考慮改水或無糖飲品，再減少炸物小食。</li>
+            </ul>
+          </article>
+          <article class="scenario-card reveal" style="--delay: 180ms;">
+            <h3>酒樓</h3>
+            <ul>
+              <li>可多選蒸魚、灼菜、清蒸點心、豆腐類和清湯菜式。</li>
+              <li>避開重醬、炸物、蜜汁、鹹魚、臘味和濃芡菜式。</li>
+              <li>多人用餐時先點一兩款清淡菜式平衡整體口味。</li>
+              <li>飲茶時可留意點心份量，避免邊傾邊不知不覺吃太多高鈉食品。</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="card reveal" style="margin-top: var(--space-8);">
+          <h3>點餐時可直接這樣說</h3>
+          <p class="muted">「麻煩少汁、少鹽、少油。」「可否醬汁分開？」「飯少一點，菜多一點。」「雞去皮，唔該。」簡單一句，往往已能令餐點更適合自己。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tips">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">每日實踐</span>
+          <h2>由今日開始的 8 個小步驟</h2>
+          <p>真正有幫助的改變，多數不是突然大改，而是每天做得到、做得久的小習慣。以下做法簡單、具體，也較容易融入香港人的日常生活。</p>
+        </div>
+
+        <ol class="tips-list reveal" aria-label="每日實踐小貼士">
+          <li><strong>1</strong><span>每餐先加一份菜，再決定主菜和主食份量。</span></li>
+          <li><strong>2</strong><span>購物時看營養標籤，先留意鈉含量，再比較不同品牌。</span></li>
+          <li><strong>3</strong><span>每星期安排 2 至 3 次魚類，代替部分加工肉或肥肉。</span></li>
+          <li><strong>4</strong><span>把白飯其中一部分轉成糙米、紅米或燕麥飯。</span></li>
+          <li><strong>5</strong><span>點外賣時要求醬汁分開，避免汁多飯多。</span></li>
+          <li><strong>6</strong><span>用白開水或無糖茶取代 1 杯甜飲，先從最常喝的那杯開始。</span></li>
+          <li><strong>7</strong><span>家中常備水果、無糖乳酪或原味堅果，減少加工零食。</span></li>
+          <li><strong>8</strong><span>煮食時先量油、後調味，避免憑手感愈加愈多。</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="meal-plan">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">一日示範餐單</span>
+          <h2>清淡、實際、容易跟到的日常例子</h2>
+          <p>以下示範不是唯一標準，而是一個較貼近日常生活的方向：少鹽、多菜、全穀、低脂，並盡量減少加工配料和含糖飲品。</p>
+        </div>
+
+        <div class="meal-grid">
+          <article class="meal-card reveal">
+            <span class="meal-label">早餐</span>
+            <h3>燕麥奶麥皮 + 香蕉</h3>
+            <ul>
+              <li>無糖麥皮加低脂奶或無糖豆奶。</li>
+              <li>配香蕉半至一條，增加飽足感。</li>
+              <li>飲品選清茶或清水。</li>
+            </ul>
+          </article>
+          <article class="meal-card reveal" style="--delay: 80ms;">
+            <span class="meal-label">午餐</span>
+            <h3>糙米飯 + 蒸魚 + 灼菜</h3>
+            <ul>
+              <li>主食以部分糙米代替白飯。</li>
+              <li>魚類配薑蔥，醬汁少量已足夠。</li>
+              <li>多加一碟灼菜，少汁少油。</li>
+            </ul>
+          </article>
+          <article class="meal-card reveal" style="--delay: 160ms;">
+            <span class="meal-label">茶點</span>
+            <h3>水果 + 原味堅果</h3>
+            <ul>
+              <li>選蘋果、橙、奇異果等整個水果。</li>
+              <li>原味堅果一小把即可，避免鹽焗或糖衣款。</li>
+              <li>以水取代奶茶或汽水。</li>
+            </ul>
+          </article>
+          <article class="meal-card reveal" style="--delay: 240ms;">
+            <span class="meal-label">晚餐</span>
+            <h3>豆腐雜菜燉煮 + 全麥包</h3>
+            <ul>
+              <li>以豆腐、菇類、番茄、西蘭花作主角。</li>
+              <li>少量橄欖油或菜油已足夠。</li>
+              <li>避免濃味芡汁，保持清淡。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>本頁內容只供健康教育參考，已確診高血壓人士應按醫護人員建議管理飲食及藥物。</p>
+      <p>資料方向參考公共健康飲食建議與高血壓飲食原則。</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="返回頂部" title="返回頂部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <script>
+    // 深淺色模式切換
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector('[data-theme-toggle]');
+      let currentTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+
+      function renderThemeIcon(theme) {
+        toggle.innerHTML = theme === 'dark'
+          ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>'
+          : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+        toggle.setAttribute('aria-label', theme === 'dark' ? '切換為淺色模式' : '切換為深色模式');
+      }
+
+      root.setAttribute('data-theme', currentTheme);
+      renderThemeIcon(currentTheme);
+
+      toggle.addEventListener('click', function () {
+        currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', currentTheme);
+        renderThemeIcon(currentTheme);
+      });
+    }());
+
+    // 手機選單
+    (function () {
+      const header = document.querySelector('.site-header');
+      const menuButton = document.querySelector('.menu-toggle');
+      const navLinks = document.querySelectorAll('.site-nav a');
+
+      if (!menuButton) return;
+
+      menuButton.addEventListener('click', function () {
+        const expanded = menuButton.getAttribute('aria-expanded') === 'true';
+        menuButton.setAttribute('aria-expanded', String(!expanded));
+        header.classList.toggle('menu-open');
+      });
+
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (window.innerWidth <= 860) {
+            header.classList.remove('menu-open');
+            menuButton.setAttribute('aria-expanded', 'false');
+          }
+        });
+      });
+    }());
+
+    // 導覽高亮與平滑導覽輔助
+    (function () {
+      const sections = document.querySelectorAll('main section[id]');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const linkMap = new Map(Array.from(navLinks).map(link => [link.getAttribute('href').slice(1), link]));
+
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach(link => link.classList.remove('active'));
+          const current = linkMap.get(entry.target.id);
+          if (current) current.classList.add('active');
+        });
+      }, { rootMargin: '-35% 0px -55% 0px', threshold: 0.15 });
+
+      sections.forEach(section => observer.observe(section));
+    }());
+
+    // 返回頂部按鈕
+    (function () {
+      const button = document.querySelector('.back-to-top');
+      const toggleButton = function () {
+        if (window.scrollY > 520) {
+          button.classList.add('show');
+        } else {
+          button.classList.remove('show');
+        }
+      };
+
+      window.addEventListener('scroll', toggleButton, { passive: true });
+      toggleButton();
+      button.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }());
+
+    // Scroll reveal，小型動畫並支援 reduced motion
+    (function () {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+
+      const revealObserver = new IntersectionObserver(function (entries, obs) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.16, rootMargin: '0px 0px -8% 0px' });
+
+      document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+    }());
+  </script>
+</body>
+</html>
